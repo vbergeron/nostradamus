@@ -1,0 +1,12 @@
+.vscode
+.bsp
+.bloop
+.env
+.metals
+.scala-build
+data
+index
+models
+target
+*.txt
+*.log
